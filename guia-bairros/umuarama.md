@@ -27,6 +27,13 @@ O Umuarama é descrito como uma propriedade particular de cerca de 240 hectares 
 - casa na mata em condomínio fechado Campos do Jordão Umuarama
 - terreno no Umuarama Campos do Jordão
 
+## Distâncias por rota (OSRM)
+
+- **Não localizado.** Em 10/11/2026, o Nominatim só achou um ponto chamado "Vila Umuarama" (-22.7589703, -45.5810175, OSM node/2722447762), a cerca de 2 km da Abernéssia. Isso não bate com a descrição deste arquivo (propriedade de mata a cerca de 6 km da cidade, onde nasce o Ribeirão Capivari), então o ponto não foi usado.
+- Buscas feitas no Nominatim (OpenStreetMap): "Umuarama, Campos do Jordão, SP, Brasil".
+- Sem coordenada confiável, as distâncias de carro até a Praça do Capivari, a Vila Abernéssia e o Portal **não foram calculadas**. Para preencher, é preciso uma coordenada de um ponto do bairro (por exemplo, a portaria ou uma rua principal) informada pelo Roberto ou tirada de fonte oficial.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`.
+
 ## Fontes
 http://www.agroreserve.com/Umuarama/Umuarama.html
 https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Capivari

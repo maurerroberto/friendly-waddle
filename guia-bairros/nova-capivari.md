@@ -26,6 +26,13 @@ Bairro de chácaras e casas grandes em área de mata, segundo anúncios: há ter
 - "casa alto padrão Nova Capivari Campos do Jordão"
 - "imóveis perto do Alto do Capivari Campos do Jordão"
 
+## Distâncias por rota (OSRM)
+
+- **Não localizado.** Em 10/11/2026, o Nominatim não achou o bairro.
+- Buscas feitas no Nominatim (OpenStreetMap): "Nova Capivari, Campos do Jordão, SP, Brasil".
+- Sem coordenada confiável, as distâncias de carro até a Praça do Capivari, a Vila Abernéssia e o Portal **não foram calculadas**. Para preencher, é preciso uma coordenada de um ponto do bairro (por exemplo, a portaria ou uma rua principal) informada pelo Roberto ou tirada de fonte oficial.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`.
+
 ## Fontes
 https://www.vivareal.com.br/venda/sp/campos-do-jordao/bairros/nova-capivari/
 https://www.imovelweb.com.br/terrenos-venda-nova-capivari.html

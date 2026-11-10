@@ -23,6 +23,13 @@ Bairro afastado do centro turístico, descrito em anúncios imobiliários como r
 - "terreno à venda Quebradas Campos do Jordão"
 - "imóveis no bairro Quebradas Campos do Jordão"
 
+## Distâncias por rota (OSRM)
+
+- **Não localizado.** Em 10/11/2026, o Nominatim não achou o bairro.
+- Buscas feitas no Nominatim (OpenStreetMap): "Quebradas, Campos do Jordão, SP, Brasil".
+- Sem coordenada confiável, as distâncias de carro até a Praça do Capivari, a Vila Abernéssia e o Portal **não foram calculadas**. Para preencher, é preciso uma coordenada de um ponto do bairro (por exemplo, a portaria ou uma rua principal) informada pelo Roberto ou tirada de fonte oficial.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`.
+
 ## Fontes
 https://portal.kenlo.com.br/imoveis/para-alugar+a-venda/casa/campos-do-jordao/quebradas
 https://www.imoveisemcamposdojordao.com/imoveis/campos-do-jordao/quebradas

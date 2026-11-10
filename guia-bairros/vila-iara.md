@@ -24,6 +24,13 @@ Bairro urbano e residencial perto do Capivari, com oferta forte de apartamentos 
 - "apartamento perto do Capivari Vila Iara"
 - "imóveis Vila Iara Campos do Jordão"
 
+## Distâncias por rota (OSRM)
+
+- **Não localizado.** Em 10/11/2026, o Nominatim não achou o bairro.
+- Buscas feitas no Nominatim (OpenStreetMap): "Vila Iara, Campos do Jordão, SP, Brasil".
+- Sem coordenada confiável, as distâncias de carro até a Praça do Capivari, a Vila Abernéssia e o Portal **não foram calculadas**. Para preencher, é preciso uma coordenada de um ponto do bairro (por exemplo, a portaria ou uma rua principal) informada pelo Roberto ou tirada de fonte oficial.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`.
+
 ## Fontes
 https://www.vivareal.com.br/venda/sp/campos-do-jordao/bairros/vila-iara/
 https://www.vivareal.com.br/venda/sp/campos-do-jordao/bairros/vila-iara/apartamento_residencial/

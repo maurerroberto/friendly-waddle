@@ -28,6 +28,13 @@ Bairro urbano consolidado na faixa entre a Vila Abernéssia e a Vila Capivari, a
 - imóvel perto do Capivari Vila Everest
 - casa na Vila Everest Campos do Jordão perto do Capivari
 
+## Distâncias por rota (OSRM)
+
+- **Não localizado.** Em 10/11/2026, o Nominatim não achou o bairro.
+- Buscas feitas no Nominatim (OpenStreetMap): "Vila Everest, Campos do Jordão, SP, Brasil".
+- Sem coordenada confiável, as distâncias de carro até a Praça do Capivari, a Vila Abernéssia e o Portal **não foram calculadas**. Para preencher, é preciso uma coordenada de um ponto do bairro (por exemplo, a portaria ou uma rua principal) informada pelo Roberto ou tirada de fonte oficial.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`.
+
 ## Fontes
 https://guiacep.com/vila-everest/campos-do-jordao/sp
 https://cep.guiamais.com.br/cep/12460003

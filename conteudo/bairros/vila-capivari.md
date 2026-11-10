@@ -132,6 +132,18 @@ Dá, mas confira antes se a convenção do condomínio permite locação de curt
 }
 ```
 
+## Distâncias por rota (OSRM)
+
+- Coordenada usada: **-22.7189966, -45.5660674**, ponto "Capivari" do OpenStreetMap (place=suburb, node/951500586), obtido no Nominatim em 10/11/2026 com a busca "Capivari, Campos do Jordão, SP, Brasil".
+- Rota de carro calculada no OSRM (router.project-osrm.org, perfil driving) em 10/11/2026, do ponto acima até:
+  - Praça do Capivari (Boulevard Genève): **1,5 km**, cerca de **3 min**
+  - Vila Abernéssia (Av. Frei Orestes Girardi, 1423): **4,2 km**, cerca de **6 min**
+  - Portal da cidade: **7,4 km**, cerca de **10 min**
+- O ponto do bairro fica a cerca de 100 m do Boulevard Genève em linha reta. A rota de 1,5 km sai do ponto do bairro e contorna as ruas de mão única até a rua mais próxima do Boulevard, que é calçadão de pedestres.
+- O ponto é uma referência do bairro, não um imóvel: de outras ruas do bairro a distância muda. O tempo do OSRM é de carro sem trânsito, então em feriado e temporada o tempo real é maior.
+- Esta seção substitui, para estes três destinos, as menções anteriores a "distâncias não calculadas (Nominatim/OSRM bloqueados)" neste arquivo.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`. Pontos de referência: Boulevard Genève (-22.7188328, -45.5669915, OSM way/81699732); Av. Frei Orestes Girardi, 1423 (-22.7372860, -45.5914039, OSM way/395905906); Portal Campos do Jordão (-22.7550789, -45.6097917, OSM way/528706434).
+
 ## Fontes
 
 - Volumes e intenção: `ahrefs-export/palavras/PESQUISA-PALAVRAS.md` (seção 4) e plano, C1.

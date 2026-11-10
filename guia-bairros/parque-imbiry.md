@@ -26,6 +26,13 @@ Bairro de casas de veraneio e moradia em meio a mata e montanhas, com casas em c
 - "chácara à venda Imbiry Campos do Jordão"
 - "imóveis Parque Imbiri Campos do Jordão"
 
+## Distâncias por rota (OSRM)
+
+- **Não localizado.** Em 10/11/2026, o Nominatim não achou o bairro.
+- Buscas feitas no Nominatim (OpenStreetMap): "Parque Imbiry, Campos do Jordão, SP, Brasil"; "Imbiry, Campos do Jordão, SP, Brasil".
+- Sem coordenada confiável, as distâncias de carro até a Praça do Capivari, a Vila Abernéssia e o Portal **não foram calculadas**. Para preencher, é preciso uma coordenada de um ponto do bairro (por exemplo, a portaria ou uma rua principal) informada pelo Roberto ou tirada de fonte oficial.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`.
+
 ## Fontes
 https://www.vivareal.com.br/venda/sp/campos-do-jordao/bairros/parque-imbiry/
 https://www.vivareal.com.br/venda/sp/campos-do-jordao/bairros/parque-imbiry/lote-terreno_residencial/

@@ -144,6 +144,18 @@ Segundo o IBGE, São Bento do Sapucaí tinha 11.674 moradores no Censo 2022.
 
 Obs.: o `RealEstateAgent` vai sem endereço de propósito. Acrescentar `address` só depois da decisão do CEP (plano, ação A5).
 
+## Distâncias por rota (OSRM)
+
+- Coordenada usada: **-22.6884605, -45.7329767**, ponto "São Bento do Sapucaí" do OpenStreetMap (boundary=administrative, relation/298342), obtido no Nominatim em 10/11/2026 com a busca "São Bento do Sapucaí, SP, Brasil".
+- Rota de carro calculada no OSRM (router.project-osrm.org, perfil driving) em 10/11/2026, do ponto acima até:
+  - Praça do Capivari (Boulevard Genève): **36,8 km**, cerca de **41 min**
+  - Vila Abernéssia (Av. Frei Orestes Girardi, 1423): **33,5 km**, cerca de **37 min**
+  - Portal da cidade: **32,4 km**, cerca de **35 min**
+- O ponto é o que o OpenStreetMap usa para a cidade (centro). A rota vai até cada ponto de Campos do Jordão.
+- O ponto é uma referência do bairro, não um imóvel: de outras ruas do bairro a distância muda. O tempo do OSRM é de carro sem trânsito, então em feriado e temporada o tempo real é maior.
+- Esta seção substitui, para estes três destinos, as menções anteriores a "distâncias não calculadas (Nominatim/OSRM bloqueados)" neste arquivo.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`. Pontos de referência: Boulevard Genève (-22.7188328, -45.5669915, OSM way/81699732); Av. Frei Orestes Girardi, 1423 (-22.7372860, -45.5914039, OSM way/395905906); Portal Campos do Jordão (-22.7550789, -45.6097917, OSM way/528706434).
+
 ## Fontes
 
 - Volumes de busca: `ahrefs-export/palavras/PESQUISA-PALAVRAS.md` (seções 3, 4 e 9) e plano, ação B7.

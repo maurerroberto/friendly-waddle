@@ -23,6 +23,17 @@ Vila Paulista é um bairro residencial da região central de Campos do Jordão, 
 - "casa perto da Abernéssia Campos do Jordão"
 - "CEP Vila Paulista Campos do Jordão"
 
+## Distâncias por rota (OSRM)
+
+- Coordenada usada: **-22.7379139, -45.5866022**, ponto "Vila Paulista" do OpenStreetMap (place=quarter, node/9448727100), obtido no Nominatim em 10/11/2026 com a busca "Vila Paulista, Campos do Jordão, SP, Brasil".
+- Rota de carro calculada no OSRM (router.project-osrm.org, perfil driving) em 10/11/2026, do ponto acima até:
+  - Praça do Capivari (Boulevard Genève): **3,3 km**, cerca de **5 min**
+  - Vila Abernéssia (Av. Frei Orestes Girardi, 1423): **0,9 km**, cerca de **2 min**
+  - Portal da cidade: **4,1 km**, cerca de **6 min**
+- O ponto é uma referência do bairro, não um imóvel: de outras ruas do bairro a distância muda. O tempo do OSRM é de carro sem trânsito, então em feriado e temporada o tempo real é maior.
+- Esta seção substitui, para estes três destinos, as menções anteriores a "distâncias não calculadas (Nominatim/OSRM bloqueados)" neste arquivo.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`. Pontos de referência: Boulevard Genève (-22.7188328, -45.5669915, OSM way/81699732); Av. Frei Orestes Girardi, 1423 (-22.7372860, -45.5914039, OSM way/395905906); Portal Campos do Jordão (-22.7550789, -45.6097917, OSM way/528706434).
+
 ## Fontes
 https://guiacep.com/vila-paulista/campos-do-jordao/sp
 https://www.qualocep.com/cep/sp/campos-do-jordao/vila-paulista-popular/

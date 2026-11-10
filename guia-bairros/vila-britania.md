@@ -27,6 +27,17 @@ Bairro vizinho à Vila Abernéssia, o centro comercial e administrativo de Campo
 - "casa Avenida Escócia Campos do Jordão"
 - "lote perto do centro de Abernéssia"
 
+## Distâncias por rota (OSRM)
+
+- Coordenada usada: **-22.7448161, -45.5869202**, ponto "Vila Britania" do OpenStreetMap (place=suburb, node/9446048694), obtido no Nominatim em 10/11/2026 com a busca "Vila Britânia, Campos do Jordão, SP, Brasil".
+- Rota de carro calculada no OSRM (router.project-osrm.org, perfil driving) em 10/11/2026, do ponto acima até:
+  - Praça do Capivari (Boulevard Genève): **4,2 km**, cerca de **7 min**
+  - Vila Abernéssia (Av. Frei Orestes Girardi, 1423): **1,2 km**, cerca de **3 min**
+  - Portal da cidade: **4,4 km**, cerca de **7 min**
+- O ponto é uma referência do bairro, não um imóvel: de outras ruas do bairro a distância muda. O tempo do OSRM é de carro sem trânsito, então em feriado e temporada o tempo real é maior.
+- Esta seção substitui, para estes três destinos, as menções anteriores a "distâncias não calculadas (Nominatim/OSRM bloqueados)" neste arquivo.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`. Pontos de referência: Boulevard Genève (-22.7188328, -45.5669915, OSM way/81699732); Av. Frei Orestes Girardi, 1423 (-22.7372860, -45.5914039, OSM way/395905906); Portal Campos do Jordão (-22.7550789, -45.6097917, OSM way/528706434).
+
 ## Fontes
 https://www.qualocep.com/cep/sp/campos-do-jordao/vila-britania/
 https://cepsbrasil.com.br/sp/campos-do-jordao/vila-britania

@@ -136,6 +136,18 @@ Depende da zona do lote e das regras internas do residencial. A Lei 4.144/2022 p
 }
 ```
 
+## Distâncias por rota (OSRM)
+
+- Coordenada usada: **-22.7255538, -45.5576718**, ponto "Loteamento Jardim Véu da Noiva" do OpenStreetMap (place=suburb, node/2722447740), obtido no Nominatim em 10/11/2026 com a busca "Loteamento Jardim Véu da Noiva, Campos do Jordão, SP, Brasil".
+- Rota de carro calculada no OSRM (router.project-osrm.org, perfil driving) em 10/11/2026, do ponto acima até:
+  - Praça do Capivari (Boulevard Genève): **3,6 km**, cerca de **8 min**
+  - Vila Abernéssia (Av. Frei Orestes Girardi, 1423): **6,3 km**, cerca de **11 min**
+  - Portal da cidade: **9,4 km**, cerca de **15 min**
+- No OpenStreetMap o ponto se chama "Loteamento Jardim Véu da Noiva".
+- O ponto é uma referência do bairro, não um imóvel: de outras ruas do bairro a distância muda. O tempo do OSRM é de carro sem trânsito, então em feriado e temporada o tempo real é maior.
+- Esta seção substitui, para estes três destinos, as menções anteriores a "distâncias não calculadas (Nominatim/OSRM bloqueados)" neste arquivo.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`. Pontos de referência: Boulevard Genève (-22.7188328, -45.5669915, OSM way/81699732); Av. Frei Orestes Girardi, 1423 (-22.7372860, -45.5914039, OSM way/395905906); Portal Campos do Jordão (-22.7550789, -45.6097917, OSM way/528706434).
+
 ## Fontes
 
 - Volumes: `ahrefs-export/palavras/PESQUISA-PALAVRAS.md` (seção 4, "Condomínios com volume"). GSC e CTR esperado: plano, C1.

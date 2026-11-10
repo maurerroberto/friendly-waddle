@@ -24,6 +24,13 @@ Bairro residencial de moradores fixos, não um bairro de veraneio. Reportagem do
 - "casa Vila Nadir Jaguaribe Campos do Jordão"
 - "terreno à venda Vila Nadir Campos do Jordão"
 
+## Distâncias por rota (OSRM)
+
+- **Não localizado.** Em 10/11/2026, o Nominatim não achou "Vila Nadir". O único resultado parecido foi "Vila Nair", que é outro bairro (no OpenStreetMap, o Portal da cidade fica na Vila Nair), por isso não foi usado.
+- Buscas feitas no Nominatim (OpenStreetMap): "Vila Nadir, Campos do Jordão, SP, Brasil"; "Vila Nair, Campos do Jordão, SP, Brasil".
+- Sem coordenada confiável, as distâncias de carro até a Praça do Capivari, a Vila Abernéssia e o Portal **não foram calculadas**. Para preencher, é preciso uma coordenada de um ponto do bairro (por exemplo, a portaria ou uma rua principal) informada pelo Roberto ou tirada de fonte oficial.
+- Registro completo: `guia-bairros/DISTANCIAS-OSRM.csv`.
+
 ## Fontes
 https://cepsbrasil.com.br/sp/campos-do-jordao/vila-nadir
 https://www.qualocep.com/cep/sp/campos-do-jordao/vila-nadir/
