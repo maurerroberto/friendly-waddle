@@ -19,6 +19,7 @@ Pasta do projeto no computador: `D:\Claude roberto@imoveisem`. Atualizado em 01/
 - Palavra-chave bem específica, por exemplo "terreno à venda na Vila Capivari com 2.060 m²".
 - O texto usa só dados reais do cadastro. Quando o cadastro e a descrição antiga não batem, o texto não cita o número.
 - **REGRA DO ROBERTO (02/12/2026): o texto nunca cita a fonte do dado.** Proibido escrever "segundo a descrição atual", "segundo a descrição", "de acordo com o cadastro", "conforme o cadastro", "pelo cadastro", "informado no cadastro", "ficha técnica", "segundo a ficha", "conforme o anúncio" e variações. O fato vai escrito direto: em vez de "Segundo o cadastro, a casa tem 3 suítes", escreva "A casa tem 3 suítes". Se o dado é incerto (cadastro e descrição não batem), ele sai do texto: não se usa a fonte para se proteger. "Cadastro de locatário" ou "cadastre seu imóvel" (processo da imobiliária) é permitido. Para achar as ocorrências: `ferramentas/achar_frases_proibidas.py`. Instruções em `ferramentas/REGRA-SEM-CITAR-FONTE.md`.
+- **REGRA DO ROBERTO (02/12/2026): o preço aparece no máximo 1 vez no texto da ficha.** Vale para cada campo: uma vez no texto, e no título só se já fizer parte dele. Nas outras menções, troque por "o valor", "o preço pedido" ou tire a frase. O mesmo script aponta "PREÇO REPETIDO".
 - O texto cabe no limite do Kenlo, de cerca de 800 palavras.
 - Depois de gravar, recarregar a ficha no Kenlo para conferir.
 - Não usar o teclado automático em abas em segundo plano.

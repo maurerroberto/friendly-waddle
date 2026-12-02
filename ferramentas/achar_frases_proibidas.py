@@ -1,4 +1,6 @@
-"""Procura, nos textos das fichas, as expressões proibidas pela regra do Roberto (02/12/2026).
+"""Procura, nos textos das fichas, o que as regras do Roberto (02/12/2026) proíbem:
+1. expressões que citam a fonte do dado ("segundo o cadastro", "ficha técnica" etc.);
+2. preço repetido: o preço pode aparecer no máximo 1 vez em cada campo de texto.
 
 Uso (no computador do Roberto):
     py -3 -X utf8 achar_frases_proibidas.py "D:\\Claude roberto@imoveisem\\textos" saida.csv
@@ -26,6 +28,14 @@ PADROES = [
     r"(?:de\s+acordo\s+com|conforme|segundo|pelo|no)\s+(?:o\s+)?an[uú]ncio",
 ]
 REGEX = re.compile("|".join(f"(?:{p})" for p in PADROES), re.IGNORECASE)
+
+# Menções de preço: "R$ 1.250.000", "R$ 1,25 milhão", "1,2 milhão de reais", "850 mil reais".
+PRECO = re.compile(
+    r"R\$\s?\d[\d.,]*(?:\s?(?:milh[aã]o|milh[oõ]es|bilh[aã]o|bilh[oõ]es|mil))?"
+    r"|\b\d[\d.,]*\s?(?:milh[aã]o|milh[oõ]es|mil)\s+de\s+reais\b"
+    r"|\b\d[\d.,]*\s?mil\s+reais\b",
+    re.IGNORECASE,
+)
 CAMPOS_TEXTO = None  # None = todos os campos de texto do JSON
 
 
@@ -63,12 +73,15 @@ def main(pasta, saida):
             if campo.startswith(("texto_publicado_antes", "nota", "doc_swa")):
                 continue
             texto_limpo = re.sub(r"<[^>]+>", " ", texto)
+            precos = PRECO.findall(texto_limpo)
+            if len(precos) > 1:
+                linhas.append([str(arq), ref, campo, f"PREÇO REPETIDO ({len(precos)}x)", " | ".join(precos)])
             for frase in frases(texto_limpo):
                 for m in REGEX.finditer(frase):
                     linhas.append([str(arq), ref, campo, m.group(0), frase.strip()])
     with open(saida, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["arquivo", "ref", "campo", "expressao", "frase"])
+        w.writerow(["arquivo", "ref", "campo", "expressao", "frase (ou os preços encontrados)"])
         w.writerows(linhas)
     refs = sorted({l[1] for l in linhas})
     print(f"{len(linhas)} ocorrências em {len(refs)} fichas. CSV: {saida}")
